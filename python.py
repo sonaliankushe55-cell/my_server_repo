@@ -1,1 +1,2 @@
-Print "heello, this is for tesrt purpose only"
+#!/usr/bin/env python3
+print("Hello World")
